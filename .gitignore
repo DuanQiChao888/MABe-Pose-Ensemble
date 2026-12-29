@@ -1,0 +1,47 @@
+# Runtime configuration and authentication
+.venv/
+venv/
+.env*
+.kaggle/
+kaggle.json
+access_token
+*credentials*.json
+*.key
+*.pem
+*.token
+
+# Local runs, raw videos and predictions
+data/
+features/
+artifacts/
+recurrent/
+ensemble/
+logs/
+submissions/
+private*/
+kaggle_run/
+*.csv
+*.parquet
+*.json
+*.log
+*.np[yz]
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.safetensors
+*.ipynb
+*.zip
+*.tar*
+*.mp4
+*.avi
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+.DS_Store

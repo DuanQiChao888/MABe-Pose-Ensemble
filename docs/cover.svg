@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 374" width="1200" height="374" role="img" aria-labelledby="title description">
+  <title id="title">MABe 2025</title>
+  <desc id="description">MABe 2025. Late submission, public 0.55008 and private 0.52541.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.65" fill="#6841a0" opacity=".22"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="374" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <path fill="#f3edff" d="M0 0H1200V374H0Z"/>
+    <rect x="594" width="606" height="374" fill="url(#dots)"/>
+    <g transform="translate(56 54)">
+      <path d="M0 0 16-9 32 0 16 9Z" fill="#6841a0"/>
+      <path d="M0 6 16 15 32 6V13L16 22 0 13Z" fill="#372754"/>
+      <path d="M22-6 32-12 42-6 32 0Z" fill="#f57959"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#372754" font-weight="700">
+      <text x="115" y="67" font-size="20" letter-spacing="2.6" fill="#6841a0">KAGGLE &#160;/&#160; BEHAVIOR DETECTION</text>
+      <text x="50" y="175" letter-spacing="-3.5" font-size="80">MABe 2025</text>
+      <path d="M56 212H525M302 244V321" stroke="#6841a0" stroke-width="1.5" opacity=".3"/>
+      <text x="54" y="277" font-size="43" letter-spacing="-1.3">0.55008</text>
+      <text x="342" y="277" font-size="43" letter-spacing="-1.3">0.52541</text>
+      <g fill="#6841a0" font-size="18" letter-spacing="1.8">
+        <text x="56" y="313">PUBLIC  /  LATE</text>
+        <text x="344" y="313">PRIVATE  /  LATE</text>
+      </g>
+    </g>
+    <g transform="translate(607 0)">
+      <defs>
+        <linearGradient id="fur" x1="0" y1="1" x2=".85" y2="0"><stop stop-color="#7149ae"/><stop offset="1" stop-color="#b49aeb"/></linearGradient>
+        <linearGradient id="apricot" x1="0" y1=".9" x2=".8" y2=".2"><stop stop-color="#d85854"/><stop offset="1" stop-color="#ffae77"/></linearGradient>
+        <g id="mouse" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+          <path d="M53-35 43-64Q35-70 31-63L26-52 28-21M42 39 41 60Q30 69 24 53L28 31M137-23 145-42Q165-54 155-31L144-17M133 25 144 43Q162 54 152 31L137 14" fill="#f5afb2" stroke="#573d63"/>
+          <path d="M0 0C-1-33 23-58 64-56S126-32 148-33Q177-33 203 0Q178 36 150 34C111 35 99 62 55 59S0 35 0 0Z" stroke="#422d5a" stroke-width="3.6"/>
+          <path d="M31-31Q47-42 65-39M19-19 21-21" fill="none" stroke-width="5" stroke="white" opacity=".38"/>
+          <path d="M151-14C130 0 112-32 127-42S159-38 154-25M151 14C130 0 112 32 127 42S159 38 154 25" fill="#f4bfd0" stroke="#422d5a"/>
+          <path d="M185-6 207-25M189-3 221-11M185 6 207 25M189 3 221 11" fill="none" stroke-width="2" stroke="#613c65"/>
+          <g fill="#34294e"><circle cx="174" cy="-15" r="5"/><circle cx="174" cy="15" r="5"/><circle cx="202" cy="0" r="5"/></g>
+          <path d="M6 0 61 0 110 0 143-26 201 0 143 26 110 0 143 0 201 0M143-26V26" stroke="#fff" stroke-width="2.5" fill="none" opacity=".78"/>
+          <g stroke="#fff" fill="#45335e">
+            <circle cx="6" cy="0" r="5.5"/><circle cx="61" cy="0" r="5.5"/><circle cx="110" cy="0" r="5.5"/>
+            <circle cx="143" cy="-26" r="5.5"/><circle cx="143" cy="26" r="5.5"/><circle cx="201" cy="0" r="5.5"/>
+          </g>
+        </g>
+      </defs>
+      <g stroke="#5d4187" stroke-width="4" fill="none" opacity=".65">
+        <path d="M23 84V50H57M500 50H534V84M534 286V320H500M57 320H23V286"/>
+      </g>
+      <path d="M70 244C4 255 26 118 102 128S188 55 134 35M490 131C577 146 511 283 427 258S319 320 369 348" fill="none" stroke="#bf89aa" stroke-width="6" stroke-linecap="round"/>
+      <path d="M71 244Q136 332 265 187M490 131Q455 1 293 186" stroke="#7154ab" fill="none" stroke-width="2.8" stroke-dasharray="4 8"/>
+      <use href="#mouse" transform="translate(68 245) rotate(-16)" fill="url(#fur)"/>
+      <use href="#mouse" transform="translate(491 131) rotate(164)" fill="url(#apricot)"/>
+      <circle cx="280" cy="186" r="37" fill="none" stroke="#593c96" stroke-dasharray="6 6" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

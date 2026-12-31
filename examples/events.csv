@@ -1,0 +1,5 @@
+row_id,video_id,agent_id,target_id,action,start_frame,stop_frame
+0,100,mouse1,mouse2,sniff,4,20
+1,100,mouse1,mouse2,chase,20,42
+2,100,mouse2,mouse1,sniff,12,28
+3,100,mouse2,self,rear,33,53

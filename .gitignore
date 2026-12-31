@@ -21,6 +21,7 @@ submissions/
 private*/
 kaggle_run/
 *.csv
+!examples/events.csv
 *.parquet
 *.json
 *.log

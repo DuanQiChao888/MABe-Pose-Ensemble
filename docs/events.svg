@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" width="1200" height="344" role="img" aria-labelledby="title desc">
+  <title id="title">Four events in a synthetic video</title>
+  <desc id="desc">Mouse 1 sniffs then chases mouse 2. Other ordered pairs can overlap in time. All stop frames are exclusive.</desc>
+  <rect width="1200" height="344" rx="24" fill="#f8f6fc"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#5b5174" font-size="19" font-weight="bold" letter-spacing="2">
+      <text x="47" y="52">SYNTHETIC VIDEO</text>
+      <text x="320" y="52">FRAME INDEX</text>
+    </g>
+    <path d="M320 88V310" stroke="#ded8eb" stroke-width="2"/><text x="320" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">0</text>
+    <path d="M450 88V310" stroke="#ded8eb" stroke-width="2"/><text x="450" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">10</text>
+    <path d="M580 88V310" stroke="#ded8eb" stroke-width="2"/><text x="580" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">20</text>
+    <path d="M710 88V310" stroke="#ded8eb" stroke-width="2"/><text x="710" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">30</text>
+    <path d="M840 88V310" stroke="#ded8eb" stroke-width="2"/><text x="840" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">40</text>
+    <path d="M970 88V310" stroke="#ded8eb" stroke-width="2"/><text x="970" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">50</text>
+    <path d="M1100 88V310" stroke="#ded8eb" stroke-width="2"/><text x="1100" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">60</text>
+    <text x="47" y="133" fill="#322348" font-size="24" font-weight="bold">mouse1 → mouse2</text>
+    <text x="47" y="209" fill="#322348" font-size="24" font-weight="bold">mouse2 → mouse1</text>
+    <text x="47" y="285" fill="#322348" font-size="24" font-weight="bold">mouse2 → self</text>
+    <rect x="372" y="98" width="208" height="54" rx="9" fill="#6945ad"/>
+    <text x="476" y="133" text-anchor="middle" font-size="21" font-weight="bold" fill="white">sniff [4, 20)</text>
+    <rect x="580" y="98" width="286" height="54" rx="9" fill="#b44130"/>
+    <text x="723" y="133" text-anchor="middle" font-size="21" font-weight="bold" fill="white">chase [20, 42)</text>
+    <rect x="476" y="174" width="208" height="54" rx="9" fill="#6945ad"/>
+    <text x="580" y="209" text-anchor="middle" font-size="21" font-weight="bold" fill="white">sniff [12, 28)</text>
+    <rect x="749" y="250" width="260" height="54" rx="9" fill="#126f6b"/>
+    <text x="879" y="285" text-anchor="middle" font-size="21" font-weight="bold" fill="white">rear [33, 53)</text>
+  </g>
+</svg>

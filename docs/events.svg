@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" width="1200" height="344" role="img" aria-labelledby="title desc">
-  <title id="title">Four events in a synthetic video</title>
-  <desc id="desc">Mouse 1 sniffs then chases mouse 2. Other ordered pairs can overlap in time. All stop frames are exclusive.</desc>
-  <rect width="1200" height="344" rx="24" fill="#f8f6fc"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <g fill="#5b5174" font-size="19" font-weight="bold" letter-spacing="2">
-      <text x="47" y="52">SYNTHETIC VIDEO</text>
-      <text x="320" y="52">FRAME INDEX</text>
-    </g>
-    <path d="M320 88V310" stroke="#ded8eb" stroke-width="2"/><text x="320" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">0</text>
-    <path d="M450 88V310" stroke="#ded8eb" stroke-width="2"/><text x="450" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">10</text>
-    <path d="M580 88V310" stroke="#ded8eb" stroke-width="2"/><text x="580" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">20</text>
-    <path d="M710 88V310" stroke="#ded8eb" stroke-width="2"/><text x="710" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">30</text>
-    <path d="M840 88V310" stroke="#ded8eb" stroke-width="2"/><text x="840" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">40</text>
-    <path d="M970 88V310" stroke="#ded8eb" stroke-width="2"/><text x="970" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">50</text>
-    <path d="M1100 88V310" stroke="#ded8eb" stroke-width="2"/><text x="1100" y="80" text-anchor="middle" fill="#6d5d82" font-size="20">60</text>
-    <text x="47" y="133" fill="#322348" font-size="24" font-weight="bold">mouse1 → mouse2</text>
-    <text x="47" y="209" fill="#322348" font-size="24" font-weight="bold">mouse2 → mouse1</text>
-    <text x="47" y="285" fill="#322348" font-size="24" font-weight="bold">mouse2 → self</text>
-    <rect x="372" y="98" width="208" height="54" rx="9" fill="#6945ad"/>
-    <text x="476" y="133" text-anchor="middle" font-size="21" font-weight="bold" fill="white">sniff [4, 20)</text>
-    <rect x="580" y="98" width="286" height="54" rx="9" fill="#b44130"/>
-    <text x="723" y="133" text-anchor="middle" font-size="21" font-weight="bold" fill="white">chase [20, 42)</text>
-    <rect x="476" y="174" width="208" height="54" rx="9" fill="#6945ad"/>
-    <text x="580" y="209" text-anchor="middle" font-size="21" font-weight="bold" fill="white">sniff [12, 28)</text>
-    <rect x="749" y="250" width="260" height="54" rx="9" fill="#126f6b"/>
-    <text x="879" y="285" text-anchor="middle" font-size="21" font-weight="bold" fill="white">rear [33, 53)</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img">
+<title>Synthetic video. Each tile is one frame. Events on each ordered pair have non-overlapping, half-open intervals.</title>
+<style>
+text{font-family:Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif} .paper{fill:#f6f9f8}.ink{fill:#172923}.muted{fill:#5c7269}.grid{fill:#ceded9} @media(prefers-color-scheme:dark){.paper{fill:#192727}.ink{fill:#f1faf6}.muted{fill:#aacabd}.grid{fill:#395750}}
+</style>
+<rect width="880" height="300" class="paper"/>
+<text x="25" y="39" font-size="25" font-weight="600" text-anchor="start" class="muted">Frame</text>
+<text x="231" y="39" font-size="24" font-weight="500" text-anchor="middle" class="muted">0</text>
+<text x="331" y="39" font-size="24" font-weight="500" text-anchor="middle" class="muted">10</text>
+<text x="431" y="39" font-size="24" font-weight="500" text-anchor="middle" class="muted">20</text>
+<text x="531" y="39" font-size="24" font-weight="500" text-anchor="middle" class="muted">30</text>
+<text x="631" y="39" font-size="24" font-weight="500" text-anchor="middle" class="muted">40</text>
+<text x="731" y="39" font-size="24" font-weight="500" text-anchor="middle" class="muted">50</text>
+<text x="831" y="39" font-size="24" font-weight="500" text-anchor="middle" class="muted">60</text>
+<text x="24" y="93" font-size="22" font-weight="600" text-anchor="start" class="ink">mouse1 → mouse2</text>
+<path class="grid" d="M231 98h8v10h-8ZM241 98h8v10h-8ZM251 98h8v10h-8ZM261 98h8v10h-8ZM271 98h8v10h-8ZM281 98h8v10h-8ZM291 98h8v10h-8ZM301 98h8v10h-8ZM311 98h8v10h-8ZM321 98h8v10h-8ZM331 98h8v10h-8ZM341 98h8v10h-8ZM351 98h8v10h-8ZM361 98h8v10h-8ZM371 98h8v10h-8ZM381 98h8v10h-8ZM391 98h8v10h-8ZM401 98h8v10h-8ZM411 98h8v10h-8ZM421 98h8v10h-8ZM431 98h8v10h-8ZM441 98h8v10h-8ZM451 98h8v10h-8ZM461 98h8v10h-8ZM471 98h8v10h-8ZM481 98h8v10h-8ZM491 98h8v10h-8ZM501 98h8v10h-8ZM511 98h8v10h-8ZM521 98h8v10h-8ZM531 98h8v10h-8ZM541 98h8v10h-8ZM551 98h8v10h-8ZM561 98h8v10h-8ZM571 98h8v10h-8ZM581 98h8v10h-8ZM591 98h8v10h-8ZM601 98h8v10h-8ZM611 98h8v10h-8ZM621 98h8v10h-8ZM631 98h8v10h-8ZM641 98h8v10h-8ZM651 98h8v10h-8ZM661 98h8v10h-8ZM671 98h8v10h-8ZM681 98h8v10h-8ZM691 98h8v10h-8ZM701 98h8v10h-8ZM711 98h8v10h-8ZM721 98h8v10h-8ZM731 98h8v10h-8ZM741 98h8v10h-8ZM751 98h8v10h-8ZM761 98h8v10h-8ZM771 98h8v10h-8ZM781 98h8v10h-8ZM791 98h8v10h-8ZM801 98h8v10h-8ZM811 98h8v10h-8ZM821 98h8v10h-8Z"/>
+<path fill="#7656ba" d="M271 94h8v18h-8ZM281 94h8v18h-8ZM291 94h8v18h-8ZM301 94h8v18h-8ZM311 94h8v18h-8ZM321 94h8v18h-8ZM331 94h8v18h-8ZM341 94h8v18h-8ZM351 94h8v18h-8ZM361 94h8v18h-8ZM371 94h8v18h-8ZM381 94h8v18h-8ZM391 94h8v18h-8ZM401 94h8v18h-8ZM411 94h8v18h-8ZM421 94h8v18h-8Z"/>
+<text x="351" y="84" font-size="23" font-weight="600" text-anchor="middle" class="ink">sniff [4, 20)</text>
+<path fill="#bc5434" d="M431 94h8v18h-8ZM441 94h8v18h-8ZM451 94h8v18h-8ZM461 94h8v18h-8ZM471 94h8v18h-8ZM481 94h8v18h-8ZM491 94h8v18h-8ZM501 94h8v18h-8ZM511 94h8v18h-8ZM521 94h8v18h-8ZM531 94h8v18h-8ZM541 94h8v18h-8ZM551 94h8v18h-8ZM561 94h8v18h-8ZM571 94h8v18h-8ZM581 94h8v18h-8ZM591 94h8v18h-8ZM601 94h8v18h-8ZM611 94h8v18h-8ZM621 94h8v18h-8ZM631 94h8v18h-8ZM641 94h8v18h-8Z"/>
+<text x="541" y="84" font-size="23" font-weight="600" text-anchor="middle" class="ink">chase [20, 42)</text>
+<text x="24" y="173" font-size="22" font-weight="600" text-anchor="start" class="ink">mouse2 → mouse1</text>
+<path class="grid" d="M231 178h8v10h-8ZM241 178h8v10h-8ZM251 178h8v10h-8ZM261 178h8v10h-8ZM271 178h8v10h-8ZM281 178h8v10h-8ZM291 178h8v10h-8ZM301 178h8v10h-8ZM311 178h8v10h-8ZM321 178h8v10h-8ZM331 178h8v10h-8ZM341 178h8v10h-8ZM351 178h8v10h-8ZM361 178h8v10h-8ZM371 178h8v10h-8ZM381 178h8v10h-8ZM391 178h8v10h-8ZM401 178h8v10h-8ZM411 178h8v10h-8ZM421 178h8v10h-8ZM431 178h8v10h-8ZM441 178h8v10h-8ZM451 178h8v10h-8ZM461 178h8v10h-8ZM471 178h8v10h-8ZM481 178h8v10h-8ZM491 178h8v10h-8ZM501 178h8v10h-8ZM511 178h8v10h-8ZM521 178h8v10h-8ZM531 178h8v10h-8ZM541 178h8v10h-8ZM551 178h8v10h-8ZM561 178h8v10h-8ZM571 178h8v10h-8ZM581 178h8v10h-8ZM591 178h8v10h-8ZM601 178h8v10h-8ZM611 178h8v10h-8ZM621 178h8v10h-8ZM631 178h8v10h-8ZM641 178h8v10h-8ZM651 178h8v10h-8ZM661 178h8v10h-8ZM671 178h8v10h-8ZM681 178h8v10h-8ZM691 178h8v10h-8ZM701 178h8v10h-8ZM711 178h8v10h-8ZM721 178h8v10h-8ZM731 178h8v10h-8ZM741 178h8v10h-8ZM751 178h8v10h-8ZM761 178h8v10h-8ZM771 178h8v10h-8ZM781 178h8v10h-8ZM791 178h8v10h-8ZM801 178h8v10h-8ZM811 178h8v10h-8ZM821 178h8v10h-8Z"/>
+<path fill="#7656ba" d="M351 174h8v18h-8ZM361 174h8v18h-8ZM371 174h8v18h-8ZM381 174h8v18h-8ZM391 174h8v18h-8ZM401 174h8v18h-8ZM411 174h8v18h-8ZM421 174h8v18h-8ZM431 174h8v18h-8ZM441 174h8v18h-8ZM451 174h8v18h-8ZM461 174h8v18h-8ZM471 174h8v18h-8ZM481 174h8v18h-8ZM491 174h8v18h-8ZM501 174h8v18h-8Z"/>
+<text x="431" y="164" font-size="23" font-weight="600" text-anchor="middle" class="ink">sniff [12, 28)</text>
+<text x="24" y="253" font-size="22" font-weight="600" text-anchor="start" class="ink">mouse2 → self</text>
+<path class="grid" d="M231 258h8v10h-8ZM241 258h8v10h-8ZM251 258h8v10h-8ZM261 258h8v10h-8ZM271 258h8v10h-8ZM281 258h8v10h-8ZM291 258h8v10h-8ZM301 258h8v10h-8ZM311 258h8v10h-8ZM321 258h8v10h-8ZM331 258h8v10h-8ZM341 258h8v10h-8ZM351 258h8v10h-8ZM361 258h8v10h-8ZM371 258h8v10h-8ZM381 258h8v10h-8ZM391 258h8v10h-8ZM401 258h8v10h-8ZM411 258h8v10h-8ZM421 258h8v10h-8ZM431 258h8v10h-8ZM441 258h8v10h-8ZM451 258h8v10h-8ZM461 258h8v10h-8ZM471 258h8v10h-8ZM481 258h8v10h-8ZM491 258h8v10h-8ZM501 258h8v10h-8ZM511 258h8v10h-8ZM521 258h8v10h-8ZM531 258h8v10h-8ZM541 258h8v10h-8ZM551 258h8v10h-8ZM561 258h8v10h-8ZM571 258h8v10h-8ZM581 258h8v10h-8ZM591 258h8v10h-8ZM601 258h8v10h-8ZM611 258h8v10h-8ZM621 258h8v10h-8ZM631 258h8v10h-8ZM641 258h8v10h-8ZM651 258h8v10h-8ZM661 258h8v10h-8ZM671 258h8v10h-8ZM681 258h8v10h-8ZM691 258h8v10h-8ZM701 258h8v10h-8ZM711 258h8v10h-8ZM721 258h8v10h-8ZM731 258h8v10h-8ZM741 258h8v10h-8ZM751 258h8v10h-8ZM761 258h8v10h-8ZM771 258h8v10h-8ZM781 258h8v10h-8ZM791 258h8v10h-8ZM801 258h8v10h-8ZM811 258h8v10h-8ZM821 258h8v10h-8Z"/>
+<path fill="#16816f" d="M561 254h8v18h-8ZM571 254h8v18h-8ZM581 254h8v18h-8ZM591 254h8v18h-8ZM601 254h8v18h-8ZM611 254h8v18h-8ZM621 254h8v18h-8ZM631 254h8v18h-8ZM641 254h8v18h-8ZM651 254h8v18h-8ZM661 254h8v18h-8ZM671 254h8v18h-8ZM681 254h8v18h-8ZM691 254h8v18h-8ZM701 254h8v18h-8ZM711 254h8v18h-8ZM721 254h8v18h-8ZM731 254h8v18h-8ZM741 254h8v18h-8ZM751 254h8v18h-8Z"/>
+<text x="661" y="244" font-size="23" font-weight="600" text-anchor="middle" class="ink">rear [33, 53)</text>
 </svg>
